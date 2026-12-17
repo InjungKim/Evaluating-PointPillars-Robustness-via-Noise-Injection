@@ -1,6 +1,6 @@
 # Evaluating PointPillars Robustness on KITTI via Noise Injection
 
-CMPE 252 final project by Ethan Yu and Injung Kim.
+CMPE 252 final project by Injung Kim.
 
 This project measures how well a pretrained [PointPillars](https://openaccess.thecvf.com/content_CVPR_2019/papers/Lang_PointPillars_Fast_Encoders_for_Object_Detection_From_Point_Clouds_CVPR_2019_paper.pdf) 3D object detector holds up when its LiDAR input is corrupted. We inject three kinds of synthetic noise into the KITTI validation point clouds at inference time (no retraining), and compare 3D AP, bird's-eye-view (BEV) AP, and speed against the clean baseline.
 
